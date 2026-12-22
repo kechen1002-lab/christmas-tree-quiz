@@ -1,0 +1,14 @@
+# Raw high-res source PNGs (web uses optimized JPEGs under assets/trees/)
+assets/originals/
+
+# Local file:// offline base64 bundle (not needed on http/https hosting)
+assets-inline.js
+
+# Draft image generation notes
+prompts-8-trees.md
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

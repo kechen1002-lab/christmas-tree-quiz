@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>测测你是哪一棵圣诞树？ · 冬日人格测试</title>
+  <meta name="description" content="如果你是一棵圣诞树，你会长在哪里，为谁亮起？12 盏灯，8 棵树，1 颗许愿星。" />
+  <!-- 严格仅加载两种衬线字体：英文 Cormorant Garamond + 中文 Noto Serif SC（思源宋体），无第三种字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 极轻飘雪背景层 -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <!-- 极简油画亚麻肌理层 -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- 主应用视图 -->
+  <main id="app" aria-live="polite"></main>
+
+  <!-- 弹层容器 -->
+  <div id="modal-root"></div>
+  <!-- 转场容器 -->
+  <div id="reveal-root"></div>
+  <!-- 轻提示 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- 仅在直接双击 file:// 打开时按需加载离线图片缓存，确保离线海报导出无跨域污染 -->
+  <script>
+    if (window.location.protocol === 'file:') {
+      document.write('<script src="./assets-inline.js"><\/script>');
+    }
+  </script>
+  <script src="./scoring.js"></script>
+  <script src="./data.js"></script>
+  <script src="./qr.js"></script>
+  <script src="./art.js"></script>
+  <script src="./poster.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
